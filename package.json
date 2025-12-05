@@ -1,0 +1,29 @@
+{
+    "name": "febrico-fragrance-backend",
+    "version": "1.0.0",
+    "description": "Full-stack e-commerce platform for Febrico Fragrance",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js",
+        "create-admin": "node create-admin.js"
+    },
+    "keywords": [
+        "e-commerce",
+        "fragrance",
+        "express",
+        "sqlite"
+    ],
+    "author": "Fahad Butt",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.18.2",
+        "sqlite3": "^5.1.6",
+        "bcryptjs": "^2.4.3",
+        "jsonwebtoken": "^9.0.2",
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1",
+        "nodemailer": "^6.9.7",
+        "stripe": "^14.5.0"
+    }
+}

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Febrico Fragrance</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>Febrico Admin</h1>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-section="dashboard">
+                    📊 Dashboard
+                </a>
+                <a href="#" class="nav-item" data-section="products">
+                    🛍️ Products
+                </a>
+                <a href="#" class="nav-item" data-section="orders">
+                    📦 Orders
+                </a>
+                <a href="#" class="nav-item" data-section="users">
+                    👥 Users
+                </a>
+                <a href="index.html" class="nav-item">
+                    🏠 Back to Store
+                </a>
+                <a href="#" class="nav-item logout" id="adminLogout">
+                    🚪 Logout
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <h2 id="pageTitle">Dashboard</h2>
+                <div class="user-info">
+                    <span id="adminName">Admin</span>
+                </div>
+            </header>
+
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="content-section active">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Total Products</h3>
+                        <p class="stat-value" id="totalProducts">12</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Total Orders</h3>
+                        <p class="stat-value" id="totalOrders">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Total Users</h3>
+                        <p class="stat-value" id="totalUsers">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Revenue</h3>
+                        <p class="stat-value" id="totalRevenue">$0.00</p>
+                    </div>
+                </div>
+
+                <div class="recent-section">
+                    <h3>Recent Orders</h3>
+                    <div id="recentOrders" class="table-container">
+                        <p>Loading...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Products Section -->
+            <section id="products" class="content-section">
+                <div class="section-header">
+                    <h3>Manage Products</h3>
+                    <button class="btn-primary" id="addProductBtn">+ Add Product</button>
+                </div>
+                <div id="productsList" class="table-container">
+                    <p>Loading products...</p>
+                </div>
+            </section>
+
+            <!-- Orders Section -->
+            <section id="orders" class="content-section">
+                <div class="section-header">
+                    <h3>Manage Orders</h3>
+                </div>
+                <div id="ordersList" class="table-container">
+                    <p>Loading orders...</p>
+                </div>
+            </section>
+
+            <!-- Users Section -->
+            <section id="users" class="content-section">
+                <div class="section-header">
+                    <h3>User Accounts</h3>
+                </div>
+                <div id="usersList" class="table-container">
+                    <p>Loading users...</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer
+        style="position: fixed; bottom: 0; right: 0; padding: 1rem 2rem; color: #888; font-size: 0.85rem; background: rgba(26, 26, 46, 0.95); border-top: 1px solid var(--border-color);">
+        © 2025 <strong style="color: var(--primary-color);">Fahad Butt</strong> - Febrico Fragrance Admin Panel | 📧
+        buttf8616@gmail.com
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2 id="modalTitle">Add Product</h2>
+            <form id="productForm">
+                <input type="hidden" id="productId">
+                <div class="form-group">
+                    <label>Product Name</label>
+                    <input type="text" id="productName" required>
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="productDescription" rows="3" required></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Price ($)</label>
+                        <input type="number" id="productPrice" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Stock</label>
+                        <input type="number" id="productStock" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <select id="productCategory" required>
+                        <option value="men">Men</option>
+                        <option value="women">Women</option>
+                        <option value="unisex">Unisex</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Image URL</label>
+                    <input type="text" id="productImage" required>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Save Product</button>
+                    <button type="button" class="btn-secondary" id="cancelProduct">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="api.js"></script>
+    <script src="admin.js"></script>
+</body>
+
+</html>
