@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Febrico Fragrance</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="cart-icon-container">
+            <div class="cart-icon" id="cartIcon">
+                🛒
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+        <div class="hero-content">
+            <img src="images/febrico_hero.png" alt="Febrico Fragrance - Premium Perfume Bottle" class="hero-image">
+            <h1 class="main-title">Febrico Fragrance</h1>
+            <p class="tagline">Crafting memories, one scent at a time.</p>
+            <a href="#products" class="cta-button">Explore Our Scents</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="products" class="container">
+            <h2 style="margin-bottom: 3rem;">Our Signature Collection</h2>
+
+            <h3 class="category-title">For Men</h3>
+            <div class="product-grid product-grid-men">
+                <div class="product-card" data-id="1" data-name="Spiced Amber" data-price="89.99">
+                    <img src="images/spiced_amber.png" alt="Spiced Amber">
+                    <h3>Spiced Amber</h3>
+                    <p>A warm and inviting scent with notes of amber, cinnamon, and a hint of sandalwood.</p>
+                    <div class="product-price">$89.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card" data-id="2" data-name="Nordic Pine" data-price="79.99">
+                    <img src="images/nordic_pine.png" alt="Nordic Pine Cologne">
+                    <h3>Nordic Pine</h3>
+                    <p>A crisp, clean scent of a forest with notes of pine needles, cedarwood, and a touch of
+                        eucalyptus.</p>
+                    <div class="product-price">$79.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card" data-id="3" data-name="Leather & Oak" data-price="94.99">
+                    <img src="images/leather_oak.png" alt="Leather & Oak Cologne">
+                    <h3>Leather & Oak</h3>
+                    <p>A bold and sophisticated aroma blending rich leather with earthy oak and a hint of tobacco.</p>
+                    <div class="product-price">$94.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card" data-id="4" data-name="Aqua Marine" data-price="84.99">
+                    <img src="images/aqua_marine.png" alt="Aqua Marine Cologne">
+                    <h3>Aqua Marine</h3>
+                    <p>A sharp and refreshing aquatic scent with notes of bergamot, neroli, and green tangerine.</p>
+                    <div class="product-price">$84.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <h3 class="category-title">For Women</h3>
+            <div class="product-grid product-grid-women">
+                <div class="product-card" data-id="5" data-name="Midnight Rose" data-price="99.99">
+                    <img src="images/midnight_rose.png" alt="Midnight Rose Perfume">
+                    <h3>Midnight Rose</h3>
+                    <p>A deep, romantic fragrance with a heart of black rose, oud, and a hint of vanilla.</p>
+                    <div class="product-price">$99.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card" data-id="6" data-name="Wild Berry" data-price="74.99">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&q=80"
+                        alt="Wild Berry Perfume">
+                    <h3>Wild Berry</h3>
+                    <p>A sweet and fruity aroma with notes of raspberry, blackberry, and a hint of musk.</p>
+                    <div class="product-price">$74.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card" data-id="7" data-name="Velvet Peach" data-price="79.99">
+                    <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=800&q=80"
+                        alt="Velvet Peach Perfume">
+                    <h3>Velvet Peach</h3>
+                    <p>A soft, luscious scent combining juicy peach, white florals, and a touch of sweet musk.</p>
+                    <div class="product-price">$79.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card" data-id="8" data-name="Jasmine Bloom" data-price="89.99">
+                    <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=800&q=80"
+                        alt="Jasmine Bloom Perfume">
+                    <h3>Jasmine Bloom</h3>
+                    <p>An elegant and timeless floral fragrance dominated by fresh jasmine and a hint of tuberose.</p>
+                    <div class="product-price">$89.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <h3 class="category-title">Unisex</h3>
+            <div class="product-grid product-grid-unisex">
+                <div class="product-card" data-id="9" data-name="Ocean Breeze" data-price="84.99">
+                    <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=800&q=80"
+                        alt="Ocean Breeze Fragrance">
+                    <h3>Ocean Breeze</h3>
+                    <p>A fresh, invigorating scent with notes of sea salt, jasmine, and driftwood.</p>
+                    <div class="product-price">$84.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card" data-id="10" data-name="Citrus Grove" data-price="69.99">
+                    <img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=800&q=80"
+                        alt="Citrus Grove Fragrance">
+                    <h3>Citrus Grove</h3>
+                    <p>A vibrant, energetic aroma bursting with lemon, mandarin, and a touch of basil.</p>
+                    <div class="product-price">$69.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card" data-id="11" data-name="Lavender Fields" data-price="74.99">
+                    <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&q=80"
+                        alt="Lavender Fields Fragrance">
+                    <h3>Lavender Fields</h3>
+                    <p>A calming and relaxing fragrance with a heart of lavender, chamomile, and a touch of vanilla.</p>
+                    <div class="product-price">$74.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card" data-id="12" data-name="Green Tea & Fig" data-price="79.99">
+                    <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=800&q=80"
+                        alt="Green Tea & Fig Fragrance">
+                    <h3>Green Tea & Fig</h3>
+                    <p>A soothing, earthy scent combining green tea leaves with sweet fig and a hint of cedar.</p>
+                    <div class="product-price">$79.99</div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section id="about" class="container">
+        <h2>About Us</h2>
+        <p>At Febrico, we believe that a fragrance is more than just a scent; it's an experience, a memory, and a form
+            of self-expression. Our master perfumers travel the world to source the finest ingredients, from rare
+            blossoms to exotic spices, to create unique and captivating fragrances that tell a story. Each bottle
+            contains a meticulously crafted blend of art and science, designed to evoke emotions and leave a lasting
+            impression.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Febrico Fragrance. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div id="cartSidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <span class="cart-close" id="cartClose">&times;</span>
+        </div>
+        <div id="cartItems" class="cart-items">
+            <!-- Cart items will be added here dynamically -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total:</strong>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Image Modal/Lightbox -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="caption"></div>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+
+</html>
